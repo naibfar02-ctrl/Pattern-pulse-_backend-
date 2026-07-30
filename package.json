@@ -1,0 +1,17 @@
+{
+  "name": "patternpulse-backend",
+  "version": "1.0.0",
+  "description": "24/7 candlestick + EMA-cross alert scanner for BTC/ETH (Binance) with Telegram notifications",
+  "main": "index.js",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "license": "MIT"
+}
